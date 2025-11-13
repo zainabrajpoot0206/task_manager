@@ -1,0 +1,8 @@
+fastapi==0.111.1
+uvicorn==0.24.0
+motor==4.4.0                # Async MongoDB driver
+python-dotenv==1.0.1         # Load .env variables
+passlib[bcrypt]==1.8.2       # Password hashing
+python-jose==3.3.0           # JWT encoding/decoding
+pydantic==2.5.1              # Data validation
+email-validator==2.3.0       # Email string validation

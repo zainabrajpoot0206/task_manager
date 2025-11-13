@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard | Task Manager</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <h2>Admin Dashboard</h2>
+    <button id="logoutBtn">Logout</button>
+  </header>
+
+  <main class="dashboard">
+    <section class="task-form">
+      <h3>Assign a Task</h3>
+      <form id="taskForm">
+        <input type="text" id="title" placeholder="Task Title" required>
+        <textarea id="description" placeholder="Task Description" required></textarea>
+        <input type="email" id="assigned_to" placeholder="Assign to (employee email)" required>
+        <select id="priority" required>
+          <option value="Low">Low priority</option>
+          <option value="Medium" selected>Medium priority</option>
+          <option value="High">High priority</option>
+        </select>
+        <input type="date" id="due_date" required>
+        <button type="submit">Create Task</button>
+      </form>
+      <p id="taskMessage" class="message"></p>
+    </section>
+
+    <section class="task-list">
+      <h3>All Tasks</h3>
+      <div id="tasksContainer"></div>
+    </section>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>
